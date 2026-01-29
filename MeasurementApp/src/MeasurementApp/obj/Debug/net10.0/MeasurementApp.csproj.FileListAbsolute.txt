@@ -1,0 +1,15 @@
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\bin\Debug\net10.0\MeasurementApp.exe
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\bin\Debug\net10.0\MeasurementApp.deps.json
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\bin\Debug\net10.0\MeasurementApp.runtimeconfig.json
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\bin\Debug\net10.0\MeasurementApp.dll
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\bin\Debug\net10.0\MeasurementApp.pdb
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\obj\Debug\net10.0\MeasurementApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\obj\Debug\net10.0\MeasurementApp.AssemblyInfoInputs.cache
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\obj\Debug\net10.0\MeasurementApp.AssemblyInfo.cs
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\obj\Debug\net10.0\MeasurementApp.csproj.CoreCompileInputs.cache
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\obj\Debug\net10.0\MeasurementApp.sourcelink.json
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\obj\Debug\net10.0\MeasurementApp.dll
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\obj\Debug\net10.0\refint\MeasurementApp.dll
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\obj\Debug\net10.0\MeasurementApp.pdb
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\obj\Debug\net10.0\MeasurementApp.genruntimeconfig.cache
+C:\Users\Luis Hoi\Desktop\C#\7D Kinematics\MeasurementApp\src\MeasurementApp\obj\Debug\net10.0\ref\MeasurementApp.dll

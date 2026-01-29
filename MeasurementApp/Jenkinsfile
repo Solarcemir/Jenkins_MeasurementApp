@@ -1,0 +1,11 @@
+pipeline {
+    agent any
+    stages {
+        stage('Checkout') { steps { echo 'Checkout code' } }
+        stage('Restore') { steps { echo 'dotnet restore' } }
+        stage('Build') { steps { echo 'dotnet build' } }
+        stage('Test') { steps { echo 'dotnet test' } }
+        stage('Run') { steps { echo 'dotnet run' } }
+        stage('Archive') { steps { echo 'archive artifacts' } }
+    }
+}
